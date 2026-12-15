@@ -70,7 +70,66 @@
 // let a = new Array(10);
 // console.log(a.length);
 
-// let a = [1, 2, 3, "sachin", "rohit"]; 
+// let a = [1, 2, 3, "sachin", "rohit"];
 
 // // console.log(a[4]);
 // console.log(a[a.length - 1]);
+// let a = [1, 2, 3, 4, 5];
+
+// console.log(a);
+// // a.push(6); // O(1)
+// // a.unshift(0); // O(n) --> n is size of the array
+// // a.pop();   O(1)
+// // a.shift(); O(n) --> n is size of the array
+
+// let deleted = a.splice(2, 3, 6, 8, 10, 1000000);
+
+// console.log(a);
+// console.log(deleted);
+
+// let a = [5, 7, 3, 4, 1];
+
+// console.log(a);
+// let subArray = a.slice(1, 5);
+// // console.log(a);
+// console.log(subArray);
+
+// function compare(elem1, elem2){
+//     // return elem1 - elem2 ;
+//     return elem2 - elem1 ;
+// }
+// a.sort(compare);
+// console.log(a);
+
+// let a = [5, 7, 3, 4, 1];
+
+// for (let i = 0; i < a.length; i++) {
+//   console.log(`Element ${a[i]} is at index ${i}`);
+// }
+
+// let i = 0;
+// while (i < a.length) {
+//   console.log(`Element ${a[i]} is at index ${i}`);
+//   i++;
+// }
+
+// do {
+//   console.log(`Element ${a[i]} is at index ${i}`);
+//   i++;
+// } while (i < a.length);
+
+// let a = [5, 7, 3, 4, 1, 6];
+
+// function callMe(value, index) {
+//   //   console.log(`Element ${value} is at index ${index}`);
+// //    return "Sachin";
+//     return 2 * value ;
+// }
+// let resForEach = a.forEach(callMe);
+// let resMap = a.map(callMe);
+// a.filter(callMe);
+// a.reduce(callMe);
+
+// console.log(resForEach);
+// console.log(resMap);
+// console.log(a)
