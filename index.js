@@ -118,18 +118,56 @@
 //   i++;
 // } while (i < a.length);
 
-// let a = [5, 7, 3, 4, 1, 6];
+let a = [5, 7, 3, 4, 1, 6];
 
 // function callMe(value, index) {
 //   //   console.log(`Element ${value} is at index ${index}`);
 // //    return "Sachin";
-//     return 2 * value ;
+//     // return 2 * value ;
+//     // let isOdd = value % 2;
+//     // return 0;
 // }
+
+// function callMe(prev, curr, index) {
+//   // console.log(prev, curr, index);
+// //   if (index === 5) return 90;
+// //   return 98;
+//     let sum = prev + curr ;
+//     return sum ;
+// }
+
 // let resForEach = a.forEach(callMe);
 // let resMap = a.map(callMe);
-// a.filter(callMe);
-// a.reduce(callMe);
+// let filteredArray = a.filter(callMe);
+// let result = a.reduce(callMe, 0);
 
 // console.log(resForEach);
 // console.log(resMap);
 // console.log(a)
+// console.log(filteredArray);
+// console.log(result);
+
+// let str = "string";
+// let name = 8457486785;
+// console.log(str);
+// // str[0] = 'S';
+// str = str[0].toUpperCase() + str.slice(1);
+// console.log(str);
+// let str = 'str';
+// let str = `str ${name}`;
+
+// let str = new String("I am a string");
+
+// console.log(str);
+
+// let str = "I am a string";
+
+// console.log(str.length);
+// console.log(str.includes("amt"));
+// console.log(str.indexOf('strt'));
+// let res = str.split(' ');
+
+// console.log(res);
+
+// let str2 = res.join(' ');
+// console.log(str2);
