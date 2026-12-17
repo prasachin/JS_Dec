@@ -118,7 +118,7 @@
 //   i++;
 // } while (i < a.length);
 
-let a = [5, 7, 3, 4, 1, 6];
+// let a = [5, 7, 3, 4, 1, 6];
 
 // function callMe(value, index) {
 //   //   console.log(`Element ${value} is at index ${index}`);
@@ -171,3 +171,75 @@ let a = [5, 7, 3, 4, 1, 6];
 
 // let str2 = res.join(' ');
 // console.log(str2);
+
+// let obj = { name: "Rohit", address: { city: "Indore", pin: "1234456" } };
+// console.log(obj);
+// console.log(typeof obj);
+// function Object() {
+//   this.name = "Not defined";
+// }
+// let obj = new Object();
+// console.log(obj);
+
+// function Animal(name, age) {
+//   this.hasForlegs = true;
+//   this.name = name;
+//   this.age = age;
+// }
+// let dog = new Animal("dog", 2);
+// let cat = new Animal("cat", 1);
+// console.log(dog,cat);
+
+// class Animal {
+//   constructor(name, age) {
+//     this.hasFourlegs = true;
+//     this.name = name;
+//     this.age = age;
+//   }
+// }
+
+// let dog = new Animal("dog", 2);
+// let cat = new Animal("cat", 1);
+
+// console.log(dog, cat);
+
+// let obj = { name: "Rohit", address: "Indore", age: 21 };
+
+// console.log(obj.address)
+// console.log(obj["address"], obj["age"], obj["dfgdfg"]);
+// console.log(Object.keys(obj))
+// console.log(obj);
+// obj.password = "123445";
+// obj['password'] = "12345";
+
+// delete obj.age;
+
+// console.log(obj);
+// let obj = { name: "Rohit", address: "Indore", age: 21 };
+
+// console.log(Object.getOwnPropertyDescriptor(obj, "name"));
+
+// Object.defineProperty(obj, "password", {
+//   value: "12345",
+//   writable: true,
+//   enumerable: true,
+//   configurable: false,
+// });
+
+// // console.log(obj.password);
+// console.log(obj);
+// // obj.password = "New password";
+// delete obj.password;
+// // console.log(Object.keys(obj));
+// console.log(obj);
+
+// let obj = { name: "Rohit", address: "Indore", age: 21 };
+
+// Object.freeze(obj);
+// Object.seal(obj);
+// console.log(obj);
+
+// // obj.age = 25;
+// delete obj.age;
+
+// console.log(obj)
